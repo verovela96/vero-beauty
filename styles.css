@@ -1,0 +1,82 @@
+body {
+    font-family: Poppins, sans-serif;
+    background: #fff8fb;
+}
+.productos-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.producto-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+.resenas-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.resenas-container div {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input,
+textarea {
+    padding: 10px;
+}
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+header {
+    background: #f3d6e4;
+    padding: 30px;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: #5a3d4a;
+}
+main {
+    padding: 30px;
+}
+footer {
+    background: #f3d6e4;
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+h2 {
+    color: #5a3d4a;
+}
+button {
+    background: #5a3d4a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+button:hover {
+    background: #7a5264;
+}
+@media (max-width: 768px) {
+    form {
+        width: 100%;
+    }
+}
