@@ -19,6 +19,7 @@
         <li><a href="#productos">Productos</a></li>
         <li><a href="#resenas">Reseñas</a></li>
         <li><a href="#contacto">Contacto</a></li>
+    </ul>
 </nav>
 <main>
     <section id="inicio">
@@ -30,26 +31,39 @@
     <section id="productos">
         <h2>Nuestros productos</h2>
 
-        <div class="productos-container">
-
-            <div class="producto-card">
-                <h3>Sérum Facial</h3>
-                <p>Hidratación y luminosidad para tu piel.</p>
-                <p>18,99 €</p>
-            </div> 
+    <div class="productos-container">
+        <div class="producto-card">
+            <h3>Sérum Facial</h3>
+            <p>Hidratación y luminosidad para tu piel.</p>
+            <p>18,99 €</p>
+            <button class="agregar-carrito" data-nombre="Sérum Facial" data-precio="18.99">
+            Agregar al carrito
+            </button>
+        </div>
             <div class="producto-card">
                 <h3>Crema Hidratante</h3>
                 <p>Nutrición y suavidad para una piel radiante.</p>
                 <p>22,99 €</p>
+                <button class="agregar-carrito" data-nombre="Crema Hidratante" data-precio="22.99">
+                Agregar al carrito
+                </button>
             </div>
             <div class="producto-card">
                 <h3>Gloss Labial</h3>
                 <p>Brillo y color para completar tu look.</p>
                 <p>12,99 €</p>
+                <button class="agregar-carrito" data-nombre="Gloss Labial" data-precio="12.99">
+                Agregar al carrito
+                </button>
             </div>
         </div>
 
     </section>
+        <section id="carrito">
+            <h2>Mi carrito</h2>
+            <ul id="lista-carrito"></ul>
+            <p>Total: <span id="total">0.00</span> €</p>
+        </section>
     <section id="resenas">
         <h2>Reseñas de nuestros clientes</h2>
 
@@ -93,5 +107,6 @@
 <footer>
     <p>&copy; 2026 Vero Beauty. Todos los derechos reservados.</p>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
