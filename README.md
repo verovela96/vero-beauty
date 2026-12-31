@@ -27,3 +27,11 @@ La página está desarrollada utilizando HTML y CSS e incluye diseño responsive
 ## Autora
 
 Verónica
+# Vero Beauty
+
+Tienda online de cosmética y cuidado facial desarrollada con HTML semántico, CSS (Flexbox, Grid y Media Queries), Bootstrap y JavaScript.
+
+## Funcionalidades
+- Productos cargados desde la API REST DummyJSON con `fetch`.
+- Carrito de compras con `localStorage`, contador, edición de cantidades, eliminación y compra simulada.
+- Reseñas en Grid y formulario de contacto validado con Formspree.

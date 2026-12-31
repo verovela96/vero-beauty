@@ -1,112 +1,96 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vero Beauty</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <meta name="description" content="Vero Beauty: tienda online de cosmética y cuidado facial con productos de belleza, reseñas y carrito dinámico.">
+    <meta name="keywords" content="Vero Beauty, cosmética, belleza, cuidado facial, sérum, crema hidratante, gloss labial">
+    <meta name="author" content="Vero Beauty">
+    <title>Vero Beauty | Tienda de Belleza</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://jsdelivr.net" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <h1>Vero Beauty</h1>
     </header>
-<nav>
-    <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#productos">Productos</a></li>
-        <li><a href="#resenas">Reseñas</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-    </ul>
-</nav>
-<main>
-    <section id="inicio">
-        <h2>Bienvenidos a Vero Beauty</h2>
-        <p>Descubre productos de belleza pensados para realzar tu estilo.</p>
-        <p>Encuentra tus productos favoritos y descubre nuevas formas de cuidar y expresar tu belleza.</p>
-    <img src="img/cosmeticos.jpg" alt="Productos de belleza de Vero Beauty">
-    </section>
-    <section id="productos">
-        <h2>Nuestros productos</h2>
 
-    <div class="productos-container">
-        <div class="producto-card">
-            <h3>Sérum Facial</h3>
-            <p>Hidratación y luminosidad para tu piel.</p>
-            <p>18,99 €</p>
-            <button class="agregar-carrito" data-nombre="Sérum Facial" data-precio="18.99">
-            Agregar al carrito
-            </button>
-        </div>
-            <div class="producto-card">
-                <h3>Crema Hidratante</h3>
-                <p>Nutrición y suavidad para una piel radiante.</p>
-                <p>22,99 €</p>
-                <button class="agregar-carrito" data-nombre="Crema Hidratante" data-precio="22.99">
-                Agregar al carrito
-                </button>
-            </div>
-            <div class="producto-card">
-                <h3>Gloss Labial</h3>
-                <p>Brillo y color para completar tu look.</p>
-                <p>12,99 €</p>
-                <button class="agregar-carrito" data-nombre="Gloss Labial" data-precio="12.99">
-                Agregar al carrito
-                </button>
-            </div>
-        </div>
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#carrito">Carrito</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
 
-    </section>
+    <main>
+        <section id="inicio">
+            <h2>Bienvenidos a Vero Beauty</h2>
+            <p>Descubre productos de belleza pensados para realzar tu estilo.</p>
+            <p>Encuentra tus productos favoritos y descubre nuevas formas de cuidar y expresar tu belleza.</p>
+            <img src="img/cosmeticos.jpg" alt="Productos de belleza de Vero Beauty">
+        </section>
+
+        <section id="productos">
+            <h2>Nuestros productos</h2>
+            <p id="estado-productos" role="status"></p>
+            <div id="productos-container" class="productos-container"></div>
+        </section>
+
         <section id="carrito">
             <h2>Mi carrito (<span id="contador-carrito">0</span>)</h2>
             <ul id="lista-carrito"></ul>
             <p>Total: <span id="total">0.00</span> €</p>
+            <button id="vaciar-carrito" type="button">Vaciar carrito</button>
+            <button id="finalizar-compra" type="button">Finalizar compra</button>
+            <p id="mensaje-carrito" role="status"></p>
         </section>
-    <section id="resenas">
-        <h2>Reseñas de nuestros clientes</h2>
 
-        <div class="resenas-container">
-
-            <div>
-                <h3>María</h3>
-                <p>Me encantaron los productos. ¡La calidad es increíble!</p>
+        <section id="resenas">
+            <h2>Reseñas de nuestros clientes</h2>
+            <div class="resenas-container">
+                <article class="resena-card">
+                    <h3>María</h3>
+                    <p>Me encantaron los productos. ¡La calidad es increíble!</p>
+                </article>
+                <article class="resena-card">
+                    <h3>Laura</h3>
+                    <p>El sérum dejó mi piel súper hidratada y luminosa.</p>
+                </article>
+                <article class="resena-card">
+                    <h3>Sofía</h3>
+                    <p>El gloss es precioso y tiene un brillo espectacular.</p>
+                </article>
             </div>
+        </section>
 
-            <div>
-                <h3>Laura</h3>
-                <p>El sérum dejó mi piel súper hidratada y luminosa.</p>
-            </div>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form id="form-contacto" action="https://formspree.io" method="POST" novalidate>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
 
-            <div>
-                <h3>Sofía</h3>
-                <p>El gloss es precioso y tiene un brillo espectacular.</p>
-            </div>
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required>
 
-        </div>
-    </section>
-    <section id="contacto">
-        <h2>Contacto</h2>
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
 
-        <form action="https://formspree.io/f/xjygkbog" method="POST">
-            <label for="nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" required>
+                <button type="submit">Enviar</button>
+                <p id="mensaje-formulario" role="status"></p>
+            </form>
+        </section>
+    </main>
 
-            <label for="email">Correo electrónico</label>
-            <input type="email" id="email" name="email" required>
+    <footer>
+        <p>&copy; 2026 Vero Beauty. Todos los derechos reservados.</p>
+    </footer>
 
-            <label for="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" required></textarea>
-
-            <button type="submit">Enviar</button>
-        </form>
-    </section>
-
-</main>
-<footer>
-    <p>&copy; 2026 Vero Beauty. Todos los derechos reservados.</p>
-</footer>
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
