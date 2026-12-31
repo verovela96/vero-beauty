@@ -1,6 +1,6 @@
 console.log("¡Bienvenidos a Vero Beauty!");
 
-const API_URL = "https://dummyjson.com";
+const API_URL = "https://dummyjson.com" + "/products/category/beauty";
 
 const productosRespaldo = [
     {
@@ -204,3 +204,4 @@ formContacto.addEventListener("submit", evento => {
 
 mostrarCarrito();
 cargarProductos();
+
